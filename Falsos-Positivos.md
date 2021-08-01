@@ -1,4 +1,11 @@
-![Problema com SHA1](https://iili.io/A4s0dX.md.png)
+No caso abaixo, o algorítmo SHA-1 não é utilizado para nenhum dado sensível, ele apenas serve para observar se há mudanças no arquivo de planilha. Além disso, escolhi-o por possuir menos chance de colisão que MD5;
 
-> Nesse caso o algorítmo SHA-1 não é utilizado para nenhum dado sensível, ele apenas serve para observar se há mudanças no arquivo de planilha. Além disso, escolhi-o por possuir menos chance de colisão que MD5;
+<div align="center">
+  <img alt="Problema com SHA1" align="center" src="https://iili.io/A4s0dX.png" />
+</div>
 
+Já ouvi falar em análise diferencial de tempo, embora com muitos exemplares de requisições possam ser feitas estatísticas, o problema é pequeno, pois a latência das requisições e o delta de tempo entre elas gera muita estabilidade para extrair informações sensíveis. Além disso, estou utilizando essas comparações para dados não sensíveis;
+
+<div align="center">
+  <img alt="Problema com comparação temporal de strings" align="center" src="https://iili.io/A4QZzJ.png">
+</div>
