@@ -11,3 +11,10 @@ Já ouvi falar em análise diferencial de tempo, embora com muitos exemplares de
 <div align="center">
   <img alt="Problema com comparação temporal de strings" align="center" src="https://iili.io/A4QZzJ.png">
 </div>
+
+Aha! sabia que viria esse, não tem problema, a base de dados é pública :)
+
+<div align="center">
+  <img alt="MongoDB exposto no .env" src="https://iili.io/AL1lja.png" />
+Bem, a nossa base de dados não armazena cadastros ou dados sensíveis, serve apenas para facilitar o deploy
+</div>
