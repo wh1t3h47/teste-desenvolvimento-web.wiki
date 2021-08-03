@@ -8,6 +8,6 @@ Esse repositório conta com diversos recursos. Temos workflows completamente aut
 
 Os workflows mencionados funcionam bem com Pull Requests e trazem qualidade e agilidade para produzir o código. ~Embora o Eslint indique falha a cada commit que fica sem ação, decidi manter ele do jeito que está porque apenas um `x` vermelho não é motivo suficiente para remove-lo, visto que o mesmo traz bastante conveniência.~
 ## Edit:
-Consegui consertar o workflow do Eslint, depois de adicionar o segredo DEBUG = true no ambiente do repositório aprendi que toda vez que o robô rodava o yarn install, ele mexia no yarn.lock, mas não conseguia comittar o arquivo, assim gerando falha. Minha solução foi um workaround que reseta o arquivo yarn.lock antes de fazer o linting.
+Consegui consertar o workflow do Eslint, depois de adicionar o segredo DEBUG = true no ambiente do repositório, aprendi que toda vez que o robô rodava o yarn install, ele mexia no yarn.lock mas não conseguia comittar o arquivo, assim gerando falha. Minha solução foi um workaround que reseta o arquivo yarn.lock antes de fazer o linting.
 
 
