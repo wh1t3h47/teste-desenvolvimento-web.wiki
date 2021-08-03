@@ -13,7 +13,7 @@
 
 
 
-O backend do teste-desenvolvimento-web foi baseado soltamente beaseado no modelo da RocketSeat e no do [mwanago](https://github.com/mwanago/express-typescript), ele conta com diversos recursos:
+O backend do teste-desenvolvimento-web foi baseado soltamente no modelo da RocketSeat e no do [mwanago](https://github.com/mwanago/express-typescript), ele conta com diversos recursos:
 
 Primeiramente, JSDoc, embora o projeto ainda não esteja 100% documentado (no momento que conferi, dia 01/08/2021), uma parte considerável da aplicação já possui documentação.
 
