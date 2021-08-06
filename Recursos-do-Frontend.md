@@ -26,4 +26,7 @@ Embora esteja com uma ótima qualidade de código, o front ainda está imcomplet
 - Criar um mecanismo de pesquisa e filtro para os Pokémons;
 - Implementar os outros métodos da CRUD, que já estão feitos no backend;
 - Criar um mecanismo de autenticação 2FA, bem como um ReCaptcha;
-- Dar um jeito de resolver o roteador sem remover as transições de animação e também sem injetar ComputedMatch na div #main-wrapper;
+- Dar um jeito de resolver o roteador sem remover as transições de animação e também sem injetar ComputedMatch na div #main-wrapper.
+
+
+Todos os plugins foram escolhidos criteriosamente para prover uma boa experiência de SEO a baixo custo (sem sacrificar funcionalidade), por exemplo, estou usando o algorítmo Brotli no compressionPlugin, esse algorítmo foi desenvolvido pela Google e promete compressão muito melhor que o gzip, mas o Github Pages não o suporta ainda.
