@@ -32,4 +32,4 @@ E, finalmente, escrevi testes para todos os métodos da CRUD, para todas as rota
 Nesse caso, posso alterar as strings de erros e os testes reagirão de acordo, que maravilha!
 
 
-Edit: Estou trazendo paginação no backend, mas sem utilizar `cursor.skip`, o motivo é que cursor.skip se torna preso ao IO e consome muito mais CPU do que utilizando `.limit()`.
+Edit: Estou trazendo paginação no backend, mas sem utilizar `cursor.skip`, o motivo é que cursor.skip se torna preso ao IO e consome muito mais CPU do que utilizando `.limit()`. A melhor forma de fazer isso é utilizando o ID, pois o ID já vem otimizado para indexar por padrão, de acordo com a documentação do MongoDB
