@@ -16,7 +16,7 @@ O template do Frontend é feito para tomar proveito do Webpack 5, enquanto o pr�
 
 A aplicação foi desenvolvida com o que chamo de `3-steps-loading`, primeiramente carregamos inline no HTML os estilos básicos e críticos (o fallback de uma barra de pesquisa e o spinner), isso garante com que a nota FCP de SEO seja boa, logo após isso, quando a aplicação já está sendo renderizada pelo React, os cartões de Pokémon carregam com fallback das imagens (o import de todas as imagens é feito de forma assíncrona).
 
-O carregamento dos cartões é feito dinamicamente, conforme o usuário vai deslizando na página, a aplicação baixa as imagens dos cartões e os dados deles. Além disso utilizamos caching com ajuda do Localforage, esse cache garante que as requisições seguintes sejam até 10 vezes mais rápidas.
+O carregamento dos cartões é feito dinamicamente: Conforme o usuário vai deslizando na página, a aplicação baixa as imagens dos cartões e os dados deles. Além disso, utilizamos caching com ajuda do Localforage e axios-cache-adapter, esse cache garante que as requisições seguintes sejam até 10 vezes mais rápidas.
 
 Antes de mexer nesse projeto, que é um dos meus maiores feitos até hoje, não sabia utilizar grid direito. Então decidi aprender na marra, pois flex é muito mais limitado e só permite uma dimensão enquanto grid permite duas. Aliás, implementei o grid com base numa técnologia que no momento está sendo desenvolvida no Firefox: [Mansonry](https://masonry.desandro.com/), ou seja, descobri até as limitações do grid e dei um jeito de contornar essa limitação.
 
